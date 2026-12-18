@@ -1,0 +1,1 @@
+EVALUATE SUMMARIZECOLUMNS('Services'[ServiceName], "Open", [Open Tickets], "Resolved", [Resolved Tickets], "CSAT", [CSAT], "Resolution", [Resolution Compliance %], "Availability", [Service Availability %])

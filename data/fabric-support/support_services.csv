@@ -1,0 +1,5 @@
+ServiceCode,ServiceName,OwningTeam,Queue,EscalationOwner
+PAY,Payments API,Payments Engineering,PAY-SUPPORT,Payments service owner
+IDN,Identity and SSO,Identity Engineering,IDN-SUPPORT,Identity service owner
+ORD,Order Management,Order Platform,ORD-SUPPORT,Order service owner
+NOT,Notifications,Messaging Platform,NOT-SUPPORT,Messaging service owner

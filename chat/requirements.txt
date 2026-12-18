@@ -1,0 +1,3 @@
+azure-identity==1.25.3
+opentelemetry-sdk==1.45.3
+azure-monitor-opentelemetry-exporter==1.0.0b61

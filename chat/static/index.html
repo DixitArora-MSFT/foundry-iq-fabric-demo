@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HR Workforce Intelligence | Foundry IQ</title>
+  <link rel="stylesheet" href="/styles.css?v=1fa4b0464a08">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="brand-mark">HR</span>
+      <span>
+        <strong>HR Workforce Intelligence</strong>
+        <small>Powered by Foundry IQ + Microsoft Fabric</small>
+      </span>
+    </a>
+    <div class="topbar-actions">
+      <span class="environment">Fictional HR demonstration</span>
+      <button id="new-chat" class="secondary" type="button">New briefing</button>
+      <a id="sign-out" class="secondary" href="/.auth/logout">Sign out</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">PEOPLE DATA. CLEARER WORKFORCE INSIGHTS.</p>
+        <h1>Understand your workforce. Start with the evidence.</h1>
+        <p class="hero-text">Explore headcount, performance, skills, learning, and attrition-risk flags in a fictional HR dataset. Ask in plain language and retrieve answers from selected Fabric Lakehouse tables through Foundry IQ.</p>
+        <div class="hero-actions">
+          <button class="primary prompt-suggestion" type="button" data-mode="hr" data-prompt="Return Employee Count, Active Employees, and High Risk Employees from the HR Lakehouse. Explain each definition and provide table evidence. Treat High/Critical risk flags as simulated labels, not predictions of departures.">Explore workforce overview</button>
+          <span>Choose a question, then press Ask. No background queries.</span>
+        </div>
+      </div>
+      <div class="impact-card">
+        <p class="card-label">FICTIONAL HR DATASET</p>
+        <strong>One workforce, connected HR perspectives</strong>
+        <div class="impact-flow">
+          <span>Ask about people</span><i>→</i><span>Query HR tables</span><i>→</i><span>Review evidence</span>
+        </div>
+        <div class="metric-row">
+          <div><b>5,000</b><small>fictional employees</small></div>
+          <div><b>50</b><small>source dataset tables</small></div>
+          <div><b>10</b><small>curated Live HR tables</small></div>
+        </div>
+        <p class="dataset-note">Dataset scope, not live KPI results. Submit a Live HR question to retrieve counts and their definitions.</p>
+      </div>
+    </section>
+
+    <section class="source-strip" aria-label="HR analysis areas">
+      <div class="source-intro">
+        <span class="live-pill">HR DATA</span>
+        <strong>Explore your workforce</strong>
+      </div>
+      <div class="source"><span class="source-icon private">01</span><div><b>Workforce composition</b><small>Employees, departments, positions, locations</small></div></div>
+      <div class="source"><span class="source-icon learn">02</span><div><b>Performance &amp; feedback</b><small>Reviews and employee survey responses</small></div></div>
+      <div class="source"><span class="source-icon web">03</span><div><b>Skills &amp; learning</b><small>Employee skills, courses, enrollments</small></div></div>
+      <div class="source"><span class="source-icon fabric">04</span><div><b>Attrition-risk flags</b><small>Simulated labels, not validated predictions</small></div></div>
+    </section>
+
+    <section class="workspace">
+      <aside class="context-panel">
+        <div>
+          <p class="eyebrow">START WITH A BUSINESS QUESTION</p>
+          <h2>Your workforce, explained</h2>
+          <p class="question-help">These questions prepare a Live HR draft. Review it, then press Ask Live HR to query the data.</p>
+          <div class="suggestions">
+            <button class="prompt-suggestion" type="button" data-mode="hr" data-prompt="Return Employee Count, Active Employees, and High Risk Employees from the HR Lakehouse with definitions and table evidence. Explain that High/Critical risk flags are simulated labels, not predictions.">Headcount and workforce overview</button>
+            <button class="prompt-suggestion" type="button" data-mode="hr" data-prompt="Show active employee headcount by department, sorted highest first. Define active status, state which tables and joins you used, and verify that the department totals reconcile to the overall active headcount.">Active employees by department</button>
+            <button class="prompt-suggestion" type="button" data-mode="hr" data-prompt="Summarize performance review ratings and employee survey responses by department using the selected HR tables. Explain the rating scales, denominators, missing data, and table evidence. Do not claim causation or calculate eNPS unless the required fields and definition are available.">Performance and employee feedback</button>
+            <button class="prompt-suggestion" type="button" data-mode="hr" data-prompt="Summarize employee skill proficiency and learning enrollment completion by department from the selected HR tables. State the proficiency and completion definitions, denominators, and table evidence. Do not infer skill gaps without required role-skill targets.">Skills and learning completion</button>
+            <button class="prompt-suggestion" type="button" data-mode="hr" data-prompt="Show employees with High or Critical attrition-risk flags by department. Explain the flag definitions and denominators, cite table evidence, and clearly state that these fictional flags are not validated predictions or explanations of actual departures.">Review simulated risk flags</button>
+          </div>
+        </div>
+
+        <div class="governance-card">
+          <span class="shield">✓</span>
+          <div><b>Fictional data. Evidence-led answers.</b><p>This is not real employee information. Live HR uses your signed-in access and returns Fabric evidence. Risk flags must not guide real employment decisions.</p></div>
+        </div>
+
+        <details class="technical-details">
+          <summary>How Live HR works</summary>
+          <ol class="architecture">
+            <li><span>1</span><div><b>You ask an HR question</b><small>Microsoft Entra sign-in supplies user context</small></div></li>
+            <li><span>2</span><div><b>Foundry IQ retrieves</b><small>Routes to the configured Fabric Data Agent</small></div></li>
+            <li><span>3</span><div><b>Fabric queries the Lakehouse</b><small>Uses the 10 curated HR tables</small></div></li>
+            <li><span>4</span><div><b>You review the evidence</b><small>Fabric source citation and retrieval traces</small></div></li>
+          </ol>
+          <p class="dataset-note">The wider fixture has 50 tables. Payroll, salary, and grievance tables are not part of the curated Live HR selection.</p>
+          <div class="suggestions">
+            <button class="prompt-suggestion" type="button" data-mode="agent" data-prompt="Explain this HR analytics demo's architecture, Microsoft Entra sign-in, source permissions, and tracing. Distinguish the direct Live HR Fabric query path from the hosted-agent briefing path, and cite sources. Do not claim that public documentation proves live workforce metrics.">Explain architecture and governance</button>
+          </div>
+        </details>
+      </aside>
+
+      <section class="chat-panel">
+        <div class="chat-heading">
+          <div>
+            <p id="experience-eyebrow" class="eyebrow">HR KNOWLEDGE BRIEFING</p>
+            <h2 id="experience-title">Explore HR context and definitions</h2>
+          </div>
+          <span class="grounded-badge">Grounded + cited</span>
+        </div>
+
+        <section id="messages" class="messages" aria-live="polite">
+          <article class="message assistant">
+            <div class="avatar">IQ</div>
+            <div class="message-body">
+              <div class="role">Foundry IQ briefing</div>
+              <p>Ask about the HR dataset catalogue, metric definitions, demo architecture, or product documentation. This hosted-agent briefing can use enterprise documents, Microsoft Learn, and web sources. For verified workforce table results, choose HR -- Fabric IQ.</p>
+            </div>
+          </article>
+        </section>
+
+        <form id="chat-form">
+          <label for="chat-mode">Analysis mode</label>
+          <select id="chat-mode" class="secondary" aria-describedby="mode-help">
+            <option value="agent" selected>Enterprise briefing</option>
+            <option value="hr">HR -- Fabric IQ</option>
+          </select>
+          <p id="mode-help" class="mode-help" aria-live="polite">Hosted-agent briefings support follow-up questions and cited background sources. Public documentation is not evidence of live HR metrics; use HR -- Fabric IQ for workforce queries.</p>
+          <label for="prompt">Your question</label>
+          <textarea id="prompt" rows="2" maxlength="20000" aria-keyshortcuts="Enter Shift+Enter" placeholder="For example: Explain the HR dataset definitions and retrieval architecture." required></textarea>
+          <div class="actions">
+            <div>
+              <span id="status">Ready for a cited briefing</span>
+              <small class="input-hint">Enter to send · Shift+Enter for a new line</small>
+            </div>
+            <button id="send" class="primary" type="submit">Ask for a briefing</button>
+          </div>
+        </form>
+      </section>
+    </section>
+
+    <section class="value-grid">
+      <article><span>01</span><h3>Workforce composition</h3><p>Explore employee counts, active status, departments, positions, and locations with clear definitions.</p></article>
+      <article><span>02</span><h3>Performance &amp; feedback</h3><p>Review rating distributions and survey responses. Check denominators and missing data before comparing groups.</p></article>
+      <article><span>03</span><h3>Skills &amp; development</h3><p>Examine recorded proficiency and learning completion. Skills gaps require role-specific targets, not assumptions.</p></article>
+      <article><span>04</span><h3>Risk flag exploration</h3><p>Inspect fictional High/Critical labels with source evidence. They do not establish causes or predict departures.</p></article>
+    </section>
+  </main>
+
+  <footer>
+    <span>HR workforce analytics · Fictional demonstration data</span>
+    <span>Foundry IQ · Microsoft Fabric · Entra sign-in · Application Insights</span>
+  </footer>
+  <script src="/app.js?v=aebf2528b2e2"></script>
+</body>
+</html>

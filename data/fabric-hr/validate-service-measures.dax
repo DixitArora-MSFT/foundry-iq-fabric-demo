@@ -1,0 +1,1 @@
+EVALUATE SUMMARIZECOLUMNS('Departments'[business_function], "Employee Count", [Employee Count], "Active Employees", [Active Employees], "High Risk Employees", [High Risk Employees])

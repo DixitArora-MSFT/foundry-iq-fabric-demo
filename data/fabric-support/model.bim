@@ -1,0 +1,438 @@
+{
+  "compatibilityLevel": 1702,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "discourageImplicitMeasures": true,
+    "annotations": [
+      {
+        "name": "SupportDemoDataset",
+        "value": "SUPPORT-DEMO-2026-10-14-v1"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "SupportLakehouse",
+        "kind": "m",
+        "expression": "let\n    Source = Sql.Database(\"${SQL_ENDPOINT_SERVER}\", \"${SQL_DATABASE_NAME}\", [CreateNavigationProperties=false])\nin\n    Source"
+      }
+    ],
+    "tables": [
+      {
+        "name": "Services",
+        "lineageTag": "5092f37f-016e-55bd-b4f2-9e2d9981b7c7",
+        "description": "Fictional support snapshot, SUPPORT-DEMO-2026-10-14-v1. Timestamp columns are UTC.",
+        "columns": [
+          {
+            "name": "ServiceCode",
+            "dataType": "string",
+            "sourceColumn": "ServiceCode",
+            "summarizeBy": "none",
+            "lineageTag": "7130c175-0ea4-514d-9e03-f089bb29022f"
+          },
+          {
+            "name": "ServiceName",
+            "dataType": "string",
+            "sourceColumn": "ServiceName",
+            "summarizeBy": "none",
+            "lineageTag": "76756d40-bfe9-5af0-bdb4-0951e54e76b4"
+          },
+          {
+            "name": "OwningTeam",
+            "dataType": "string",
+            "sourceColumn": "OwningTeam",
+            "summarizeBy": "none",
+            "lineageTag": "a24ff20f-2c3f-5ec8-b321-c34c89a6ba4d"
+          },
+          {
+            "name": "Queue",
+            "dataType": "string",
+            "sourceColumn": "Queue",
+            "summarizeBy": "none",
+            "lineageTag": "b1626c71-7cd9-5e21-817c-cb2e40e8eef7"
+          },
+          {
+            "name": "EscalationOwner",
+            "dataType": "string",
+            "sourceColumn": "EscalationOwner",
+            "summarizeBy": "none",
+            "lineageTag": "9184fe64-7709-5189-b9a4-0da375e4c1bd"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "support_services",
+            "mode": "directLake",
+            "source": {
+              "type": "entity",
+              "entityName": "support_services",
+              "schemaName": "dbo",
+              "expressionSource": "SupportLakehouse"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tickets",
+        "lineageTag": "0b7e734e-253b-5818-b7fd-41db1bf61487",
+        "description": "Fictional support snapshot, SUPPORT-DEMO-2026-10-14-v1. Timestamp columns are UTC.",
+        "columns": [
+          {
+            "name": "TicketID",
+            "dataType": "string",
+            "sourceColumn": "TicketID",
+            "summarizeBy": "none",
+            "lineageTag": "e39f4a7d-33a6-5a1c-82f1-b2baa5749846"
+          },
+          {
+            "name": "ServiceCode",
+            "dataType": "string",
+            "sourceColumn": "ServiceCode",
+            "summarizeBy": "none",
+            "lineageTag": "9586b5d9-09d6-5dfd-a64e-105a0b629852"
+          },
+          {
+            "name": "Priority",
+            "dataType": "string",
+            "sourceColumn": "Priority",
+            "summarizeBy": "none",
+            "lineageTag": "4361b299-25b0-53c8-800e-9f3dd15acc05"
+          },
+          {
+            "name": "CustomerLabel",
+            "dataType": "string",
+            "sourceColumn": "CustomerLabel",
+            "summarizeBy": "none",
+            "lineageTag": "d3dff200-cfe3-58d2-b750-5cccbf44d0cf"
+          },
+          {
+            "name": "CreatedAtUTC",
+            "dataType": "dateTime",
+            "sourceColumn": "CreatedAtUTC",
+            "summarizeBy": "none",
+            "lineageTag": "699f2b74-b06e-51b4-8dc0-fb7cee5676c3"
+          },
+          {
+            "name": "FirstResponseAtUTC",
+            "dataType": "dateTime",
+            "sourceColumn": "FirstResponseAtUTC",
+            "summarizeBy": "none",
+            "lineageTag": "c7437d9a-c7fc-5646-b4ed-b5765f7fbb3c"
+          },
+          {
+            "name": "FinalDeadlineUTC",
+            "dataType": "dateTime",
+            "sourceColumn": "FinalDeadlineUTC",
+            "summarizeBy": "none",
+            "lineageTag": "dd1cde9b-d4d1-50be-9160-486b57ff49ab"
+          },
+          {
+            "name": "ResolvedAtUTC",
+            "dataType": "dateTime",
+            "sourceColumn": "ResolvedAtUTC",
+            "summarizeBy": "none",
+            "lineageTag": "701b7836-4a9c-5f63-ad94-ad00b13f3cd4"
+          },
+          {
+            "name": "SnapshotUTC",
+            "dataType": "dateTime",
+            "sourceColumn": "SnapshotUTC",
+            "summarizeBy": "none",
+            "lineageTag": "2ae12b6c-c0dd-5484-808d-0feb77bdaacd"
+          },
+          {
+            "name": "IsResolved",
+            "dataType": "boolean",
+            "sourceColumn": "IsResolved",
+            "summarizeBy": "none",
+            "lineageTag": "1b13df96-7b75-5b73-b3bd-d186b990e6ef"
+          },
+          {
+            "name": "FirstResponseOnTime",
+            "dataType": "boolean",
+            "sourceColumn": "FirstResponseOnTime",
+            "summarizeBy": "none",
+            "lineageTag": "f4e81b1a-06c1-54f8-97cc-7de5d73c0bb2"
+          },
+          {
+            "name": "ResolutionOnTime",
+            "dataType": "boolean",
+            "sourceColumn": "ResolutionOnTime",
+            "summarizeBy": "none",
+            "lineageTag": "c6d957d2-66a2-5490-bf20-db427ebbb73b"
+          },
+          {
+            "name": "ResolutionHours",
+            "dataType": "double",
+            "sourceColumn": "ResolutionHours",
+            "summarizeBy": "none",
+            "lineageTag": "cb317a5f-17e9-506e-ab3f-a01ee039f8ac"
+          },
+          {
+            "name": "FinalSLAStatus",
+            "dataType": "string",
+            "sourceColumn": "FinalSLAStatus",
+            "summarizeBy": "none",
+            "lineageTag": "cf0089a3-6c7d-552e-bdc7-1650e57fd24e"
+          },
+          {
+            "name": "MitigationAtRisk",
+            "dataType": "boolean",
+            "sourceColumn": "MitigationAtRisk",
+            "summarizeBy": "none",
+            "lineageTag": "bc040abe-bd2c-5c96-9905-595da3e849c6"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "support_tickets",
+            "mode": "directLake",
+            "source": {
+              "type": "entity",
+              "entityName": "support_tickets",
+              "schemaName": "dbo",
+              "expressionSource": "SupportLakehouse"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Tickets Opened",
+            "expression": "COUNTROWS('Tickets')",
+            "formatString": "#,0",
+            "description": "All tickets opened in the fixed reporting snapshot.",
+            "lineageTag": "d97fd0d6-5875-57f6-847e-f43bdd6a9ab5",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Resolved Tickets",
+            "expression": "CALCULATE([Tickets Opened], 'Tickets'[IsResolved] = TRUE())",
+            "formatString": "#,0",
+            "description": "Tickets resolved by the fixed snapshot.",
+            "lineageTag": "baa22795-3876-51f0-b1e8-4da607ee2b09",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Open Tickets",
+            "expression": "CALCULATE([Tickets Opened], 'Tickets'[IsResolved] = FALSE())",
+            "formatString": "#,0",
+            "description": "Unresolved tickets at the fixed snapshot, not the current date.",
+            "lineageTag": "7add705f-5889-5d6d-a9e1-2ae310d3e915",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "First Response Compliance %",
+            "expression": "DIVIDE(CALCULATE([Tickets Opened], 'Tickets'[FirstResponseOnTime] = TRUE()), [Tickets Opened])",
+            "formatString": "0.0%",
+            "description": "On-time acknowledgements divided by all opened tickets.",
+            "lineageTag": "f3f24190-4d2e-55df-96fb-e5cfffc32869",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Resolution Compliance %",
+            "expression": "DIVIDE(CALCULATE([Resolved Tickets], 'Tickets'[ResolutionOnTime] = TRUE()), [Resolved Tickets])",
+            "formatString": "0.0%",
+            "description": "On-time final resolutions divided only by resolved tickets.",
+            "lineageTag": "b87e77a4-e61f-5e7d-b7d3-70047ccc2c5e",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Average Resolution Hours",
+            "expression": "CALCULATE(AVERAGE('Tickets'[ResolutionHours]), 'Tickets'[IsResolved] = TRUE())",
+            "formatString": "0.00",
+            "description": "Elapsed clock hours for resolved synthetic tickets, including nonbusiness hours.",
+            "lineageTag": "d7eb9466-a9f4-55f8-9ed5-20392ffe45d4",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Overdue Open Tickets",
+            "expression": "CALCULATE([Open Tickets], 'Tickets'[FinalSLAStatus] = \"Overdue\")",
+            "formatString": "#,0",
+            "description": "Unresolved tickets past their final-resolution deadline at the snapshot.",
+            "lineageTag": "c10d7777-41b8-5893-b672-943d87e270c7",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Final Resolution At Risk Tickets",
+            "expression": "CALCULATE([Open Tickets], 'Tickets'[FinalSLAStatus] = \"At risk\")",
+            "formatString": "#,0",
+            "description": "Unresolved tickets at risk of missing the final-resolution deadline.",
+            "lineageTag": "ddca594b-5332-5feb-bee6-001b56ceeb96",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Mitigation At Risk Tickets",
+            "expression": "CALCULATE([Open Tickets], 'Tickets'[MitigationAtRisk] = TRUE())",
+            "formatString": "#,0",
+            "description": "P1 mitigation risk, distinct from final-resolution risk.",
+            "lineageTag": "9fd068a9-b97c-5a0b-835e-a75bac15eaae",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "CSAT",
+            "expression": "AVERAGE('Surveys'[Score])",
+            "formatString": "0.0",
+            "description": "Average returned survey score on a 1-5 scale; do not average service averages.",
+            "lineageTag": "1a40618c-9ebd-5a77-a28b-15a1ccb0182d",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Survey Responses",
+            "expression": "COUNTROWS('Surveys')",
+            "formatString": "#,0",
+            "description": "Number of returned surveys, not all resolved tickets.",
+            "lineageTag": "00aaef73-2e68-531d-b28b-ae5dac829106",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Positive Survey %",
+            "expression": "DIVIDE(CALCULATE([Survey Responses], 'Surveys'[Score] >= 4), [Survey Responses])",
+            "formatString": "0.0%",
+            "description": "Returned surveys scored 4 or 5 divided by all returned surveys.",
+            "lineageTag": "baacb602-8d2e-5f28-920b-63dca9e5b6d9",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Service Availability %",
+            "expression": "SELECTEDVALUE('ServiceStatus'[Availability])",
+            "formatString": "0.00%",
+            "description": "Recorded availability in a single-service context; blank when values differ.",
+            "lineageTag": "b8e9f5e8-9210-5834-95e0-865820f47749",
+            "displayFolder": "Support KPIs"
+          },
+          {
+            "name": "Services Below Availability Target",
+            "expression": "COUNTROWS(FILTER('ServiceStatus', 'ServiceStatus'[Availability] < 'ServiceStatus'[AvailabilityTarget]))",
+            "formatString": "#,0",
+            "description": "Count of services below their recorded availability target.",
+            "lineageTag": "ffedb735-482d-5347-b2c7-749bad5685b9",
+            "displayFolder": "Support KPIs"
+          }
+        ]
+      },
+      {
+        "name": "Surveys",
+        "lineageTag": "7d7ce3ba-bf99-5c76-9006-6c36ba90dde8",
+        "description": "Fictional support snapshot, SUPPORT-DEMO-2026-10-14-v1. Timestamp columns are UTC.",
+        "columns": [
+          {
+            "name": "SurveyID",
+            "dataType": "string",
+            "sourceColumn": "SurveyID",
+            "summarizeBy": "none",
+            "lineageTag": "0607f109-2dde-50dc-bfd9-974ad1026638"
+          },
+          {
+            "name": "TicketID",
+            "dataType": "string",
+            "sourceColumn": "TicketID",
+            "summarizeBy": "none",
+            "lineageTag": "42f2827a-88f0-5dae-9d3e-1318bbec2f63"
+          },
+          {
+            "name": "Score",
+            "dataType": "int64",
+            "sourceColumn": "Score",
+            "summarizeBy": "none",
+            "lineageTag": "60dcff40-9a21-5320-b3a3-1557e96d46e5"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "support_surveys",
+            "mode": "directLake",
+            "source": {
+              "type": "entity",
+              "entityName": "support_surveys",
+              "schemaName": "dbo",
+              "expressionSource": "SupportLakehouse"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ServiceStatus",
+        "lineageTag": "ce4cf7b7-7ca0-5d16-8f47-bb378f0d63d2",
+        "description": "Fictional support snapshot, SUPPORT-DEMO-2026-10-14-v1. Timestamp columns are UTC.",
+        "columns": [
+          {
+            "name": "ServiceCode",
+            "dataType": "string",
+            "sourceColumn": "ServiceCode",
+            "summarizeBy": "none",
+            "lineageTag": "be124b3f-affe-5376-8d9b-0accbd18352a"
+          },
+          {
+            "name": "SnapshotUTC",
+            "dataType": "dateTime",
+            "sourceColumn": "SnapshotUTC",
+            "summarizeBy": "none",
+            "lineageTag": "5ee082f8-a884-5005-b9c9-76b67bf03088"
+          },
+          {
+            "name": "Availability",
+            "dataType": "double",
+            "sourceColumn": "Availability",
+            "summarizeBy": "none",
+            "lineageTag": "718ea233-4117-5dfc-9c5b-0dc3628651c0"
+          },
+          {
+            "name": "AvailabilityTarget",
+            "dataType": "double",
+            "sourceColumn": "AvailabilityTarget",
+            "summarizeBy": "none",
+            "lineageTag": "dfc7fb24-1742-57dc-98e9-d1870a12b741"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "support_service_status",
+            "mode": "directLake",
+            "source": {
+              "type": "entity",
+              "entityName": "support_service_status",
+              "schemaName": "dbo",
+              "expressionSource": "SupportLakehouse"
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "cb44bd8a-dcaa-5660-8e67-c601f723ba22",
+        "fromTable": "Tickets",
+        "fromColumn": "ServiceCode",
+        "toTable": "Services",
+        "toColumn": "ServiceCode",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "e1ec0a65-9c8e-5a00-b71e-03f06988307a",
+        "fromTable": "Surveys",
+        "fromColumn": "TicketID",
+        "toTable": "Tickets",
+        "toColumn": "TicketID",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "3853768a-2854-5c0f-aec5-3af412fa017f",
+        "fromTable": "ServiceStatus",
+        "fromColumn": "ServiceCode",
+        "toTable": "Services",
+        "toColumn": "ServiceCode",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      }
+    ]
+  }
+}

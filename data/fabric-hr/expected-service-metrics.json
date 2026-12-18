@@ -1,0 +1,62 @@
+{
+  "Legal": {
+    "Employee Count": 442,
+    "Active Employees": 254,
+    "High Risk Employees": 175
+  },
+  "Marketing": {
+    "Employee Count": 435,
+    "Active Employees": 273,
+    "High Risk Employees": 174
+  },
+  "Procurement": {
+    "Employee Count": 412,
+    "Active Employees": 262,
+    "High Risk Employees": 168
+  },
+  "Security": {
+    "Employee Count": 409,
+    "Active Employees": 242,
+    "High Risk Employees": 175
+  },
+  "Operations": {
+    "Employee Count": 450,
+    "Active Employees": 255,
+    "High Risk Employees": 176
+  },
+  "Data & Analytics": {
+    "Employee Count": 391,
+    "Active Employees": 232,
+    "High Risk Employees": 155
+  },
+  "Human Resources": {
+    "Employee Count": 406,
+    "Active Employees": 250,
+    "High Risk Employees": 161
+  },
+  "Sales": {
+    "Employee Count": 423,
+    "Active Employees": 268,
+    "High Risk Employees": 156
+  },
+  "Customer Success": {
+    "Employee Count": 418,
+    "Active Employees": 250,
+    "High Risk Employees": 168
+  },
+  "Product": {
+    "Employee Count": 413,
+    "Active Employees": 239,
+    "High Risk Employees": 177
+  },
+  "Engineering": {
+    "Employee Count": 389,
+    "Active Employees": 222,
+    "High Risk Employees": 145
+  },
+  "Finance": {
+    "Employee Count": 412,
+    "Active Employees": 233,
+    "High Risk Employees": 170
+  }
+}

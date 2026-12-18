@@ -1,0 +1,28 @@
+{
+  "datasetVersion": "SUPPORT-DEMO-2026-10-14-v1",
+  "snapshotIST": "2026-10-14T17:00:00+05:30",
+  "status": "prepared-locally-not-deployed",
+  "tableRows": {
+    "support_services": 4,
+    "support_tickets": 120,
+    "support_surveys": 100,
+    "support_service_status": 4
+  },
+  "measureNames": [
+    "Tickets Opened",
+    "Resolved Tickets",
+    "Open Tickets",
+    "First Response Compliance %",
+    "Resolution Compliance %",
+    "Average Resolution Hours",
+    "Overdue Open Tickets",
+    "Final Resolution At Risk Tickets",
+    "Mitigation At Risk Tickets",
+    "CSAT",
+    "Survey Responses",
+    "Positive Survey %",
+    "Service Availability %",
+    "Services Below Availability Target"
+  ],
+  "note": "Synthetic data. The 12 active tickets and aggregate totals match the private files. Closed-ticket durations, individual survey assignments and derived service KPI breakdowns are additional fictional fixtures, not facts from those files. Connection and item placeholders are filled by the deployment script."
+}

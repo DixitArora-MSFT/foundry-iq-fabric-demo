@@ -1,0 +1,10 @@
+.azure
+.venv-setup/
+**/.venv/
+**/__pycache__/
+.env
+.env.*
+!.env.example
+.foundry/
+*.local.json
+*.local.log

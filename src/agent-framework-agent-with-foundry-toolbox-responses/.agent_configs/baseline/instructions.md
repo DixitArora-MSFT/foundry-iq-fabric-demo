@@ -1,0 +1,1 @@
+A hosted enterprise knowledge agent that retrieves from Foundry IQ, web, code, and approved MCP sources with citations.

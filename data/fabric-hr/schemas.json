@@ -1,0 +1,2407 @@
+{
+  "legal_entities": [
+    [
+      "legal_entity_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "entity_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "entity_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "country_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "currency_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "tax_registration_number",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "effective_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "business_units": [
+    [
+      "business_unit_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "legal_entity_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "unit_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "unit_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "business_function",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "leader_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "annual_budget",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "divisions": [
+    [
+      "division_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "business_unit_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "division_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "division_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "strategy_theme",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "leader_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "effective_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "departments": [
+    [
+      "department_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "division_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "department_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "department_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "business_function",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "manager_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "cost_center_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "cost_centers": [
+    [
+      "cost_center_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "legal_entity_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "cost_center_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "cost_center_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "budget_owner_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "annual_budget",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "actual_spend",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "locations": [
+    [
+      "location_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "location_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "location_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "city",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "country_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "timezone",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "workplace_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "capacity",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "job_families": [
+    [
+      "job_family_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "family_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "family_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "business_function",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "career_track",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "description",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "job_roles": [
+    [
+      "job_role_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "job_family_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "role_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "role_title",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "job_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "flsa_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "minimum_salary",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "midpoint_salary",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "maximum_salary",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "currency_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "positions": [
+    [
+      "position_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "job_role_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "department_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "location_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "position_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "position_title",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "reports_to_position_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "fte",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "position_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "vacancy_date",
+      "DATE",
+      "NULL"
+    ]
+  ],
+  "employees": [
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_number",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "first_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "last_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "work_email",
+      "NVARCHAR(254)",
+      "NOT NULL"
+    ],
+    [
+      "gender",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "date_of_birth",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "hire_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "employment_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "employment_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "position_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "manager_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "location_id",
+      "INT",
+      "NOT NULL"
+    ]
+  ],
+  "employment_history": [
+    [
+      "employment_history_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "event_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "effective_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "previous_position_id",
+      "INT",
+      "NULL"
+    ],
+    [
+      "new_position_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "reason",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "initiated_by_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "approval_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "compensation_history": [
+    [
+      "compensation_history_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "effective_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "base_salary",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "variable_pay_target",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "equity_value",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "currency_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "pay_grade",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "change_reason",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ]
+  ],
+  "benefits_enrollments": [
+    [
+      "benefit_enrollment_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "plan_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "plan_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "coverage_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "enrollment_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "employee_contribution",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "employer_contribution",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "enrollment_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "leave_requests": [
+    [
+      "leave_request_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "leave_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "start_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "end_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "duration_days",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "request_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "approver_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "submitted_date",
+      "DATE",
+      "NOT NULL"
+    ]
+  ],
+  "attendance_records": [
+    [
+      "attendance_record_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "work_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "scheduled_hours",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "worked_hours",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "overtime_hours",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "absence_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "work_mode",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "work_schedules": [
+    [
+      "work_schedule_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "schedule_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "weekly_hours",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "shift_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "remote_days_per_week",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "effective_start_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "effective_end_date",
+      "DATE",
+      "NULL"
+    ],
+    [
+      "status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "performance_cycles": [
+    [
+      "performance_cycle_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "cycle_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "cycle_year",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "start_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "end_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "review_deadline",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "cycle_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "rating_scale",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "performance_reviews": [
+    [
+      "performance_review_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "performance_cycle_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "reviewer_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "overall_rating",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "potential_rating",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "goal_achievement_pct",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "review_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "completed_date",
+      "DATE",
+      "NULL"
+    ],
+    [
+      "review_summary",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ]
+  ],
+  "performance_goals": [
+    [
+      "performance_goal_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "performance_cycle_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "goal_title",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "goal_category",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "target_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "weight_pct",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "completion_pct",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "goal_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "manager_comments",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ]
+  ],
+  "competency_ratings": [
+    [
+      "competency_rating_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "performance_cycle_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "competency_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "self_rating",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "manager_rating",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "target_rating",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "assessment_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "development_priority",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "feedback_entries": [
+    [
+      "feedback_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "provider_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "feedback_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "feedback_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "feedback_channel",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "feedback_text",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ],
+    [
+      "visibility",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "follow_up_required",
+      "BIT",
+      "NOT NULL"
+    ]
+  ],
+  "engagement_surveys": [
+    [
+      "engagement_survey_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "survey_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "survey_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "launch_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "close_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "target_population",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "response_rate_pct",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "survey_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "survey_responses": [
+    [
+      "survey_response_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "engagement_survey_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "response_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "engagement_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "manager_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "wellbeing_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "growth_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "enps_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "free_text_feedback",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "sentiment_analyses": [
+    [
+      "sentiment_analysis_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "source_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "source_record_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "analysis_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "sentiment_label",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "sentiment_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "confidence_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "primary_topic",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "key_phrase",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ]
+  ],
+  "recognition_awards": [
+    [
+      "recognition_award_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "nominator_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "award_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "award_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "company_value",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "award_reason",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ],
+    [
+      "points_awarded",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "monetary_value",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ]
+  ],
+  "one_on_one_meetings": [
+    [
+      "meeting_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "manager_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "meeting_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "duration_minutes",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "discussion_topics",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ],
+    [
+      "employee_mood",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "action_items",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ],
+    [
+      "next_meeting_date",
+      "DATE",
+      "NOT NULL"
+    ]
+  ],
+  "learning_courses": [
+    [
+      "learning_course_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "course_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "course_title",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "skill_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "delivery_method",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "duration_hours",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "difficulty_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "provider_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "course_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "learning_enrollments": [
+    [
+      "learning_enrollment_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "learning_course_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "enrollment_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "completion_date",
+      "DATE",
+      "NULL"
+    ],
+    [
+      "enrollment_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "completion_pct",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "assessment_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "employee_rating",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ]
+  ],
+  "employee_skills": [
+    [
+      "employee_skill_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "skill_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "proficiency_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "years_experience",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "last_used_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "verified_by_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "verification_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "skill_assessments": [
+    [
+      "skill_assessment_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "skill_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "assessment_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "assessment_method",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "assessed_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "score",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "assessor_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "valid_until",
+      "DATE",
+      "NOT NULL"
+    ]
+  ],
+  "skill_gaps": [
+    [
+      "skill_gap_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "skill_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "current_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "required_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "gap_severity",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "business_priority",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "target_close_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "recommended_action",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "career_aspirations": [
+    [
+      "career_aspiration_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "desired_role_title",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "desired_job_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "mobility_preference",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "relocation_willingness",
+      "BIT",
+      "NOT NULL"
+    ],
+    [
+      "target_timeline_months",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "last_updated_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "manager_support",
+      "BIT",
+      "NOT NULL"
+    ]
+  ],
+  "development_plans": [
+    [
+      "development_plan_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "plan_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "start_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "target_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "development_focus",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "planned_actions",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ],
+    [
+      "progress_pct",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "plan_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "mentor_employee_id",
+      "INT",
+      "NOT NULL"
+    ]
+  ],
+  "succession_plans": [
+    [
+      "succession_plan_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "position_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "incumbent_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "criticality",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "retirement_risk",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "successor_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "readiness_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "bench_strength",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "review_date",
+      "DATE",
+      "NOT NULL"
+    ]
+  ],
+  "talent_pools": [
+    [
+      "talent_pool_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "pool_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "pool_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "business_function",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "owner_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "created_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "target_size",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "pool_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "talent_pool_memberships": [
+    [
+      "talent_pool_membership_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "talent_pool_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "nomination_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "nominated_by_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "membership_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "readiness_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "retention_priority",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "attrition_risk_scores": [
+    [
+      "attrition_risk_score_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "assessment_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "risk_probability",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "risk_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "primary_risk_factor",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "secondary_risk_factor",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "model_version",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "confidence_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "review_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "retention_recommendations": [
+    [
+      "retention_recommendation_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "recommendation_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "recommendation_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "recommended_action",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "priority",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "estimated_cost",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "expected_impact",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "owner_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "action_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "employee_relations_cases": [
+    [
+      "employee_relations_case_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "case_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "opened_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "closed_date",
+      "DATE",
+      "NULL"
+    ],
+    [
+      "case_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "severity",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "assigned_hr_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "resolution",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "confidentiality_level",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "grievances": [
+    [
+      "grievance_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "submitted_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "grievance_category",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "grievance_summary",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ],
+    [
+      "investigator_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "resolution_date",
+      "DATE",
+      "NULL"
+    ],
+    [
+      "outcome",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "appeal_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "exit_interviews": [
+    [
+      "exit_interview_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "termination_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "departure_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "primary_reason",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ],
+    [
+      "secondary_reason",
+      "NVARCHAR(1000)",
+      "NULL"
+    ],
+    [
+      "new_employer_industry",
+      "NVARCHAR(150)",
+      "NULL"
+    ],
+    [
+      "would_rehire",
+      "BIT",
+      "NOT NULL"
+    ],
+    [
+      "would_recommend",
+      "BIT",
+      "NOT NULL"
+    ],
+    [
+      "exit_comments",
+      "NVARCHAR(1000)",
+      "NOT NULL"
+    ]
+  ],
+  "recruitment_requisitions": [
+    [
+      "requisition_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "position_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "requisition_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "opened_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "target_hire_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "recruiter_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "hiring_manager_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "requisition_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "priority",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "budgeted_salary",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ]
+  ],
+  "candidates": [
+    [
+      "candidate_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "candidate_number",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "first_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "last_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "email",
+      "NVARCHAR(254)",
+      "NOT NULL"
+    ],
+    [
+      "country_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "years_experience",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "highest_education",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "source_channel",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "consent_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "job_applications": [
+    [
+      "job_application_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "candidate_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "requisition_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "application_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "application_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "current_stage",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "screening_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "interview_score",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "rejection_reason",
+      "NVARCHAR(1000)",
+      "NULL"
+    ]
+  ],
+  "offers": [
+    [
+      "offer_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "job_application_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "candidate_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "requisition_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "offer_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "proposed_start_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "offered_salary",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "currency_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "offer_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "decline_reason",
+      "NVARCHAR(1000)",
+      "NULL"
+    ]
+  ],
+  "onboarding_tasks": [
+    [
+      "onboarding_task_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "task_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "task_category",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "assigned_to_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "due_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "completed_date",
+      "DATE",
+      "NULL"
+    ],
+    [
+      "task_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "completion_notes",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "payroll_results": [
+    [
+      "payroll_result_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "pay_period_start",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "pay_period_end",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "gross_pay",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "base_pay",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "variable_pay",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "deductions",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "tax_withheld",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "net_pay",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "currency_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "workforce_plans": [
+    [
+      "workforce_plan_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "department_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "plan_year",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "scenario_name",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "current_headcount",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "planned_hires",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "planned_exits",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "target_headcount",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "labor_budget",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "plan_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "headcount_snapshots": [
+    [
+      "headcount_snapshot_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "department_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "snapshot_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "active_headcount",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "fte_count",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "contractor_count",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "vacancy_count",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "female_pct",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "voluntary_attrition_pct",
+      "DECIMAL(14,2)",
+      "NOT NULL"
+    ],
+    [
+      "average_tenure_years",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ]
+  ],
+  "hr_actions": [
+    [
+      "hr_action_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "action_type",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "effective_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "reason_code",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "workflow_status",
+      "NVARCHAR(150)",
+      "NOT NULL"
+    ],
+    [
+      "initiator_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "approver_employee_id",
+      "INT",
+      "NOT NULL"
+    ],
+    [
+      "created_date",
+      "DATE",
+      "NOT NULL"
+    ],
+    [
+      "completed_date",
+      "DATE",
+      "NULL"
+    ]
+  ]
+}

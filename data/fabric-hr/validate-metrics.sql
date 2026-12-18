@@ -1,0 +1,15 @@
+SELECT
+ (SELECT COUNT(DISTINCT employee_id) FROM employees) AS [Employee Count],
+ (SELECT COUNT(DISTINCT employee_id) FROM employees WHERE employment_status = 'Active') AS [Active Employees],
+ (SELECT COUNT(DISTINCT employee_id) FROM employees WHERE employment_status = 'Terminated') AS [Terminated Employees],
+ (SELECT COUNT(DISTINCT employee_id) FROM attrition_risk_scores WHERE risk_probability >= 0.6) AS [High Risk Employees],
+ 1.0 * (SELECT COUNT(DISTINCT employee_id) FROM attrition_risk_scores WHERE risk_probability >= 0.6) / (SELECT COUNT(DISTINCT employee_id) FROM employees) AS [High Risk %],
+ (SELECT AVG(engagement_score) FROM survey_responses) AS [Average Engagement Score],
+ (SELECT COUNT(*) FROM survey_responses) AS [Survey Responses],
+ (SELECT COUNT(DISTINCT employee_id) FROM performance_reviews WHERE review_status = 'Completed') AS [Reviewed Employees],
+ (SELECT AVG(overall_rating) FROM performance_reviews WHERE review_status = 'Completed') AS [Average Performance Rating],
+ (SELECT COUNT(*) FROM learning_enrollments) AS [Learning Enrollments],
+ (SELECT COUNT(*) FROM learning_enrollments WHERE enrollment_status = 'Completed') AS [Completed Learning Enrollments],
+ 1.0 * (SELECT COUNT(*) FROM learning_enrollments WHERE enrollment_status = 'Completed') / (SELECT COUNT(*) FROM learning_enrollments) AS [Learning Completion %],
+ (SELECT COUNT(*) FROM employee_skills) AS [Recorded Skills],
+ (SELECT SUM(p.fte) FROM employees e JOIN positions p ON e.position_id = p.position_id WHERE e.employment_status = 'Active') AS [Active FTE]

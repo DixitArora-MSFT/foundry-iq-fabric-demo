@@ -1,0 +1,30 @@
+{
+  "Payments API": {
+    "Open": 4,
+    "Resolved": 38,
+    "CSAT": 4.5,
+    "Resolution": 0.8421052631578947,
+    "Availability": 0.9990000000000001
+  },
+  "Identity and SSO": {
+    "Open": 3,
+    "Resolved": 27,
+    "CSAT": 4.148148148148148,
+    "Resolution": 1.0,
+    "Availability": 0.9997
+  },
+  "Order Management": {
+    "Open": 3,
+    "Resolved": 25,
+    "CSAT": 4.434782608695652,
+    "Resolution": 1.0,
+    "Availability": 0.9994
+  },
+  "Notifications": {
+    "Open": 2,
+    "Resolved": 18,
+    "CSAT": 4.583333333333333,
+    "Resolution": 1.0,
+    "Availability": 0.9998999999999999
+  }
+}

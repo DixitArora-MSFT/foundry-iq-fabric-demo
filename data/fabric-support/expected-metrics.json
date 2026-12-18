@@ -1,0 +1,15 @@
+{
+  "Opened": 120,
+  "Resolved": 108,
+  "Open": 12,
+  "FirstResponse": 0.9583333333333334,
+  "Resolution": 0.9444444444444444,
+  "AverageHours": 60.361111111111114,
+  "Overdue": 4,
+  "FinalRisk": 2,
+  "MitigationRisk": 1,
+  "CSAT": 4.4,
+  "Surveys": 100,
+  "PositiveSurvey": 0.86,
+  "AvailabilityMisses": 2
+}
